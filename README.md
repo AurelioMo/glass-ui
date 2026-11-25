@@ -25,18 +25,16 @@ spring motion — from the control centre and notifications to the volume panel,
 widgets and folders. It runs as an LSPosed module — nothing on the system partition is
 changed, and turning the module off brings stock One UI straight back.
 
-## New in 3.0 · Prisma Aurora
+## New in 3.1.1 · Prisma Cristal
 
-The 3.x family is called **Prisma**. 3.0.0 is **Prisma Aurora**, with motion and light taken from ColorOS 17:
+The 3.x family is called **Prisma**. In **Prisma Cristal**, notifications scroll softly past the header and the expanded Dynamic Island lights up under your finger.
 
-- **Haptics and sound** on every Glass UI interaction, following Android's vibration and touch-sound settings
-- **Living Flow** — a soft light follows your finger on tiles and sliders
-- **Album art colour** shared by the control centre player, the island and the shade media card
-- **Spring cascade** when the shade and control centre open, layered overscroll and a curved edge glow on sliders
-- **Notification stacks** for collapsed groups
-- **Per-app volume**, **wide connection tiles** and **resizable folders** by dragging
-- **Charging ring** on the Dynamic Island in Samsung's charging colours
-- One light/dark glass palette across every surface and glass style
+- Translucent notification cards in light mode and cleaner notification groups
+- Smoother control centre opening and tile expansion
+- Translucent folders and quick panel with non-Samsung live wallpapers
+- Faster first open of the volume panel
+
+[Read the full release notes](https://github.com/AurelioMo/glass-ui/releases/tag/v3.1.1)
 
 ## Highlights
 
